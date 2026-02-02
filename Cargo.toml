@@ -1,0 +1,11 @@
+[package]
+name = "qgen"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+clearscreen = "4.0"
+fast_qr = "0.13"
+terminal_size = "0.4"
+
